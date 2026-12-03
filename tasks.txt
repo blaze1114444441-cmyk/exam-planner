@@ -1,0 +1,5 @@
+[x] Solve 10 algebra equations
+[ ] Read history chapter 4
+[ ] Practice git commands
+[ ] Create HTML layout
+[ ] Review CSS selectors

@@ -1,0 +1,3 @@
+1. Mathematica: Algebra, Geometry
+2. History: WW II, Cold War
+3. Programming: Git Basics, HTML/CSS
